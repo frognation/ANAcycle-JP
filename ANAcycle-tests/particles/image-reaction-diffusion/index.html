@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Reaction-Diffusion</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body>
+    <!-- Canvas for rendering reaction-diffusion -->
+    <div id="canvas-container"></div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button id="prevBtn">← Previous</button>
+        <span id="imageName"></span>
+        <button id="nextBtn">Next →</button>
+    </div>
+
+    <!-- Hidden images for processing (populated via JS) -->
+    <div class="hidden-images" id="hiddenImages"></div>
+
+    <script src="main.js"></script>
+</body>
+</html>

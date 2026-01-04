@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANAcycle Tests - Project Index</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            color: #fff;
+            font-weight: 300;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            color: #888;
+            margin-bottom: 3rem;
+            font-size: 1rem;
+        }
+
+        .category {
+            margin-bottom: 3rem;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #fff;
+            font-weight: 400;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid #333;
+        }
+
+        .subcategory {
+            margin-left: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .subcategory-title {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #bbb;
+            font-weight: 400;
+        }
+
+        .project-list {
+            list-style: none;
+            margin-left: 1.5rem;
+        }
+
+        .project-list li {
+            margin-bottom: 0.5rem;
+        }
+
+        .project-list a {
+            color: #4a9eff;
+            text-decoration: none;
+            transition: color 0.2s;
+            display: inline-block;
+        }
+
+        .project-list a:hover {
+            color: #70b4ff;
+            text-decoration: underline;
+        }
+
+        .project-list a::before {
+            content: '→ ';
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+
+        .project-list a:hover::before {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ANAcycle Tests</h1>
+        <p class="subtitle">Project Index</p>
+
+        <div class="category">
+            <h2 class="category-title">animated-images</h2>
+            <ul class="project-list">
+                <li><a href="animated-images/floating-images/index.html">Floating Images</a></li>
+                <li><a href="animated-images/circling-images/index.html">Circling Images</a></li>
+            </ul>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">animated-type-tests</h2>
+            <ul class="project-list">
+                <li><a href="animated-type-tests/index.html">Animated Type Tests</a></li>
+            </ul>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">ascii</h2>
+
+            <div class="subcategory">
+                <h3 class="subcategory-title">image-morph / morph-on-click</h3>
+                <ul class="project-list">
+                    <li><a href="ascii/image-morph/morph-on-click/no-logo/index.html">No Logo</a></li>
+                    <li><a href="ascii/image-morph/morph-on-click/image+logo-top/index.html">Image + Logo Top</a></li>
+                </ul>
+
+                <div style="margin-left: 1.5rem; margin-top: 1rem;">
+                    <h4 style="color: #999; font-size: 0.95rem; margin-bottom: 0.5rem; font-weight: 400;">image+logo-center variants</h4>
+                    <ul class="project-list">
+                        <li><a href="ascii/image-morph/morph-on-click/image+logo-center/image+logo-center-1/index.html">Image + Logo Center 1</a></li>
+                        <li><a href="ascii/image-morph/morph-on-click/image+logo-center/image+logo-center-2/index.html">Image + Logo Center 2</a></li>
+                        <li><a href="ascii/image-morph/morph-on-click/image+logo-center/image+logo-center-mousemove/index.html">Image + Logo Center Mousemove</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="subcategory">
+                <h3 class="subcategory-title">image-morph / morph-on-scroll</h3>
+                <ul class="project-list">
+                    <li><a href="ascii/image-morph/morph-on-scroll/scroll-map-1/index.html">Scroll Map 1</a></li>
+                    <li><a href="ascii/image-morph/morph-on-scroll/scroll-map-2/index.html">Scroll Map 2</a></li>
+                    <li><a href="ascii/image-morph/morph-on-scroll/scroll-snap/index.html">Scroll Snap</a></li>
+                </ul>
+            </div>
+
+            <div class="subcategory">
+                <h3 class="subcategory-title">other</h3>
+                <ul class="project-list">
+                    <li><a href="ascii/text-morph-on-scroll/index.html">Text Morph on Scroll</a></li>
+                    <li><a href="ascii/mousemove/index.html">Mousemove</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">dots</h2>
+            <ul class="project-list">
+                <li><a href="dots/dots-simple/index.html">Dots Simple</a></li>
+                <li><a href="dots/dots-move-on-click/index.html">Dots Move on Click</a></li>
+                <li><a href="dots/dots-shrink-on-click/index.html">Dots Shrink on Click</a></li>
+                <li><a href="dots/dots-transfer-on-scroll/index.html">Dots Transfer on Scroll</a></li>
+            </ul>
+        </div>
+
+        <div class="category">
+            <h2 class="category-title">particles</h2>
+            <ul class="project-list">
+                <li><a href="particles/image-particles/index.html">Image Particles</a></li>
+                <li><a href="particles/image-metaballs/index.html">Image Metaballs</a></li>
+                <li><a href="particles/image-flow-field/index.html">Image Flow Field</a></li>
+                <li><a href="particles/image-voronoi/index.html">Image Voronoi</a></li>
+                <li><a href="particles/image-voronoi-tessellation/index.html">Image Voronoi Tessellation</a></li>
+                <li><a href="particles/image-erosion/index.html">Image Erosion</a></li>
+                <li><a href="particles/image-reaction-diffusion/index.html">Image Reaction-Diffusion</a></li>
+                <li><a href="particles/image-cellular-automation/index.html">Image Cellular Automation</a></li>
+                <li><a href="particles/particles-to-pattern/index.html">Particles to Pattern</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
